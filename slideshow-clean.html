@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Framer 3D Slideshow</title>
+
+    <!-- Essential Framer CSS for the slideshow -->
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: rgb(255, 248, 237);
+            font-family: "Satoshi", sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* Slideshow Container */
+        .slideshow-wrapper {
+            width: 100%;
+            height: 500px;
+            position: relative;
+            mask: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 19.72%, rgba(0, 0, 0, 1) 80%, rgba(0, 0, 0, 0) 100%);
+            -webkit-mask: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 19.72%, rgba(0, 0, 0, 1) 80%, rgba(0, 0, 0, 0) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Main slideshow component */
+        .framer-SrCqw.framer-n7oh7a {
+            align-content: center;
+            align-items: center;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            gap: 10px;
+            height: 500px;
+            justify-content: center;
+            overflow: hidden;
+            padding: 0;
+            position: relative;
+            width: 1200px;
+        }
+
+        .framer-SrCqw .framer-18sfqik {
+            align-content: center;
+            align-items: center;
+            display: flex;
+            flex: 1 0 0px;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            gap: 10px;
+            height: min-content;
+            justify-content: center;
+            overflow: visible;
+            padding: 0;
+            position: relative;
+            transform-style: preserve-3d;
+            width: 1px;
+        }
+
+        .framer-SrCqw .framer-1j38ets {
+            align-content: center;
+            align-items: center;
+            display: flex;
+            flex: 1 0 0px;
+            flex-direction: column;
+            flex-wrap: nowrap;
+            gap: 10px;
+            height: min-content;
+            justify-content: center;
+            overflow: visible;
+            padding: 0;
+            position: relative;
+            transform-style: preserve-3d;
+            width: 1px;
+        }
+
+        .framer-SrCqw .framer-jqyyw2 {
+            align-content: center;
+            align-items: center;
+            display: flex;
+            flex: none;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            height: 400px;
+            justify-content: space-between;
+            overflow: visible;
+            padding: 0;
+            position: relative;
+            transform-style: preserve-3d;
+            width: 1400px;
+        }
+
+        .framer-SrCqw .framer-61s6s8,
+        .framer-SrCqw .framer-136ky85,
+        .framer-SrCqw .framer-1c2486d,
+        .framer-SrCqw .framer-1uqc4oy,
+        .framer-SrCqw .framer-1hof8fa,
+        .framer-SrCqw .framer-1uavnh5,
+        .framer-SrCqw .framer-ozhdks,
+        .framer-SrCqw .framer-gon2kz,
+        .framer-SrCqw .framer-nn8b03,
+        .framer-SrCqw .framer-141787o,
+        .framer-SrCqw .framer-20ak6t,
+        .framer-SrCqw .framer-198rc70 {
+            backface-visibility: hidden;
+            flex: none;
+            height: 400px;
+            overflow: hidden;
+            position: relative;
+            width: 280px;
+            will-change: transform;
+        }
+
+        .framer-SrCqw .framer-ybx3e6,
+        .framer-SrCqw .framer-bfxn5x,
+        .framer-SrCqw .framer-80t3x0,
+        .framer-SrCqw .framer-ce9hg6,
+        .framer-SrCqw .framer-f1eujk {
+            align-content: center;
+            align-items: center;
+            display: flex;
+            flex: none;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            height: 400px;
+            justify-content: space-between;
+            left: calc(50% - 1400px / 2);
+            overflow: visible;
+            padding: 0;
+            position: absolute;
+            top: calc(50% - 400px / 2);
+            transform-style: preserve-3d;
+            width: 1400px;
+            z-index: 1;
+        }
+
+        /* Image styling */
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border-radius: inherit;
+            object-position: center;
+            object-fit: cover;
+        }
+
+        [data-framer-background-image-wrapper="true"] {
+            position: absolute;
+            border-radius: inherit;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="slideshow-wrapper">
+        <div class="framer-SrCqw framer-n7oh7a framer-v-n7oh7a" data-framer-name="Variant 1">
+            <div class="framer-18sfqik" data-framer-name="Slider" style="opacity:1;transform:perspective(600px)">
+                <div class="framer-1j38ets" data-framer-name="Circle">
+                    <!-- Image 01 at 90deg -->
+                    <div class="framer-jqyyw2" data-framer-name="Image 01" style="transform:rotateY(90deg)">
+                        <div class="framer-61s6s8" data-framer-name="Image 07"
+                            style="border-radius:20px;transform:rotateY(90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/0SE7AXQ2fF2cbI9VpejbLJajyDM.jpeg"
+                                    alt="Team member 1">
+                            </div>
+                        </div>
+                        <div class="framer-136ky85" data-framer-name="Image 01"
+                            style="border-radius:20px;transform:rotateY(-90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/57FQ23G8YHiC363dq9ZuPtwr0.jpeg"
+                                    alt="Team member 2">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Image 02 at 120deg -->
+                    <div class="framer-ybx3e6" data-framer-name="Image 02" style="transform:rotateY(120deg)">
+                        <div class="framer-1c2486d" data-framer-name="Image 06"
+                            style="border-radius:20px;transform:rotateY(90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/U9l9kstfWWpRl449CvhR4d0JeT0.jpeg"
+                                    alt="Team member 3">
+                            </div>
+                        </div>
+                        <div class="framer-1uqc4oy" data-framer-name="Image 12"
+                            style="border-radius:20px;transform:rotateY(-90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/kbNFZce57OnBXCn4MAJiLPGO7XA.jpeg"
+                                    alt="Team member 4">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Image 03 at 150deg -->
+                    <div class="framer-bfxn5x" data-framer-name="Image 03" style="transform:rotateY(150deg)">
+                        <div class="framer-1hof8fa" data-framer-name="Image 05"
+                            style="border-radius:20px;transform:rotateY(90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/VGtYWf0GDjuYy6su9d25bNj39w.jpeg"
+                                    alt="Team member 5">
+                            </div>
+                        </div>
+                        <div class="framer-1uavnh5" data-framer-name="Image 11"
+                            style="border-radius:20px;transform:rotateY(-90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/2oXDTiWOk4Nv4eP6dJOIJaKnvE.jpeg"
+                                    alt="Team member 6">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Image 04 at 180deg -->
+                    <div class="framer-80t3x0" data-framer-name="Image 04" style="transform:rotateY(180deg)">
+                        <div class="framer-ozhdks" data-framer-name="Image 04"
+                            style="border-radius:20px;transform:rotateY(90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/QxNLs6KRLKF2Ez6aHcc8gZgMHFI.jpeg"
+                                    alt="Team member 7">
+                            </div>
+                        </div>
+                        <div class="framer-gon2kz" data-framer-name="Image 10"
+                            style="border-radius:20px;transform:rotateY(-90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/nDrewfow2YN710qbCwekZ125Fg.jpeg"
+                                    alt="Team member 8">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Image 05 at 60deg -->
+                    <div class="framer-ce9hg6" data-framer-name="Image 05" style="transform:rotateY(60deg)">
+                        <div class="framer-nn8b03" data-framer-name="Image 08"
+                            style="border-radius:20px;transform:rotateY(90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/Pce8zh8gSMxh8wVYEHEOy4SvVc.jpeg"
+                                    alt="Team member 9">
+                            </div>
+                        </div>
+                        <div class="framer-141787o" data-framer-name="Image 02"
+                            style="border-radius:20px;transform:rotateY(-90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/sHEb4U6G3rUiHgH4ZDlRM19I5S4.jpeg"
+                                    alt="Team member 10">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Image 06 at 30deg -->
+                    <div class="framer-f1eujk" data-framer-name="Image 06" style="transform:rotateY(30deg)">
+                        <div class="framer-20ak6t" data-framer-name="Image 09"
+                            style="border-radius:20px;transform:rotateY(90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/6mmjFHOHpG2hp6goATRJeAR6M.jpeg"
+                                    alt="Team member 11">
+                            </div>
+                        </div>
+                        <div class="framer-198rc70" data-framer-name="Image 03"
+                            style="border-radius:20px;transform:rotateY(-90deg)">
+                            <div data-framer-background-image-wrapper="true">
+                                <img decoding="async"
+                                    src="https://framerusercontent.com/images/SQfk5KKyL6UHiGpazb6E0fPxH8.jpeg"
+                                    alt="Team member 12">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Framer Animation Scripts -->
+    <script type="framer/appear" id="__framer__appearAnimationsContent">
+        {
+            ".framer-SrCqw": {
+                "framer-1j38ets": {
+                    "rotate": [
+                        { "value": 0, "timingFunction": "linear" },
+                        { "value": 360, "timingFunction": "linear" }
+                    ]
+                }
+            }
+        }
+    </script>
+
+    <!-- Main Framer Runtime -->
+    <script type="module" async>
+        // Simple rotation animation for the circle
+        function startSlideshow() {
+            const circle = document.querySelector('.framer-1j38ets');
+            if (!circle) return;
+
+            let rotation = 0;
+            const rotationSpeed = 30; // degrees per second
+
+            function animate() {
+                rotation += rotationSpeed / 60; // 60fps
+                rotation = rotation % 360;
+                circle.style.transform = `rotateY(${rotation}deg)`;
+                requestAnimationFrame(animate);
+            }
+
+            // Start animation after a short delay
+            setTimeout(() => {
+                animate();
+            }, 1000);
+        }
+
+        // Start when page loads
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', startSlideshow);
+        } else {
+            startSlideshow();
+        }
+    </script>
+</body>
+
+</html>
